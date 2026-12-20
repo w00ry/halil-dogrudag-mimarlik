@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeler — Halil Doğrudağ Mimarlık</title>
+  <meta name="description" content="Halil Doğrudağ Mimarlık: seçilmiş mimari, iç mimari, konut ve ticari projeler.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .logo {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .logo-img {
+      display: block;
+      height: 52px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+      mix-blend-mode: lighten;
+    }
+
+    .site-footer .logo-img {
+      height: 82px;
+      max-width: 280px;
+    }
+
+    @media (max-width: 768px) {
+      .logo-img {
+        height: 42px;
+      }
+
+      .site-footer .logo-img {
+        height: 68px;
+      }
+    }
+  </style>
+  <script>
+    /* Sayfa geçişi: önceki sayfadan perdeyle gelindiyse perde kapalı başlar (flaş olmaz) */
+    (function (d) { var r = d.documentElement; r.classList.add('js'); try { var l = sessionStorage.getItem('pt'); if (l !== null) { sessionStorage.removeItem('pt'); r.classList.add('pt-in'); r.style.setProperty('--pt-label', '"' + l.replace(/"/g, '') + '"'); } } catch (e) { } })(document);
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="header-in">
+      <a class="logo" href="index.html" aria-label="Halil Doğrudağ Mimarlık — Ana sayfa">
+        <img class="logo-img" src="images/logo.png" alt="Halil Doğrudağ Mimarlık">
+      </a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="projeler.html" class="is-active" aria-current="page">Projeler</a>
+        <a href="hakkimizda.html">Biz Kimiz</a>
+        <a href="ekibimiz.html">Ekibimiz</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Menüyü aç" aria-expanded="false"
+        aria-controls="mnav"><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mnav" id="mnav">
+    <ul>
+      <li><a href="hizmetler.html"><em>01</em>Hizmetler</a></li>
+      <li><a href="projeler.html" class="is-active"><em>02</em>Projeler</a></li>
+      <li><a href="hakkimizda.html"><em>03</em>Biz Kimiz</a></li>
+      <li><a href="ekibimiz.html"><em>04</em>Ekibimiz</a></li>
+      <li><a href="iletisim.html"><em>05</em>İletişim</a></li>
+    </ul>
+    <p class="mnav-foot">Grada Sitesi, Doğukent, 1224. Sokak No: 2<br>63000 Karaköprü / Şanlıurfa<br>+90 535 363 89
+      61<br>info@halildogrudagmimarlik.com</p>
+  </div>
+  <main id="icerik">
+    <section class="banner">
+      <div class="wrap">
+        <p class="crumb label" data-reveal><a href="index.html">Ana Sayfa</a><span>/</span><span>Projeler</span></p>
+        <h1 class="display" data-reveal="100"><strong>PROJELER</strong>SEÇİLMİŞ MİMARİ ÇALIŞMALAR</h1>
+        <p class="lead" data-reveal="200">Konut, villa, otel ve ticari mekân ölçeğinde hayata geçirdiğimiz çağdaş mimari
+          ve iç mimari projelerimizi inceleyin.</p>
+      </div>
+    </section>
+    <section class="section s-white" style="padding-top:clamp(50px,6vw,90px)">
+      <div class="wrap" style="max-width:1600px">
+        <div class="filters" role="group" aria-label="Proje kategorileri"><button type="button" data-filter="all"
+            aria-pressed="true" class="is-active">Tümü</button><button type="button" data-filter="mimari"
+            aria-pressed="false">Mimari</button><button type="button" data-filter="ic-mimari" aria-pressed="false">İç
+            Mimari</button><button type="button" data-filter="konut" aria-pressed="false">Konut</button><button
+            type="button" data-filter="ticari" aria-pressed="false">Ticari</button><span class="count">6 proje</span>
+        </div>
+        <div class="pgrid" id="projectGrid">
+          <button class="pcard" type="button" data-title="TEB-ET DÖNER" data-cat="ticari ic-mimari" data-loc="Şanlıurfa"
+            data-year="2025" data-area="Restoran / Ticari" data-img="images/proje-1.jpeg"
+            data-desc="Marka kimliğini modern ve sıcak bir yeme-içme atmosferiyle buluşturan Teb-Et Döner projesinde; yüksek ziyaretçi akışına uygun fonksiyonel yerleşim, doğal doku kontrastları ve davetkâr aydınlatma kurgusu ön planda tutuldu."
+            data-reveal="0" aria-label="Teb-Et Döner detayını aç"><img src="images/proje-1.jpeg" width="800"
+              height="1000" loading="lazy" alt="Teb-Et Döner mimari ve iç mekan görseli"><span class="pname">Teb-Et
+              Döner</span></button>
+          <button class="pcard" type="button" data-title="BÜYÜK MARDİN OTELİ" data-cat="ticari mimari" data-loc="Mardin"
+            data-year="2025" data-area="Otel / Konaklama" data-img="images/proje-2.png"
+            data-desc="Bölgenin köklü mimari karakterini çağdaş konaklama standartlarıyla yorumlayan Büyük Mardin Oteli; dengeli cephe oranları, ferah ortak alanları ve misafir konforunu merkeze alan mekânsal kurgusuyla tasarlandı."
+            data-reveal="90" aria-label="Büyük Mardin Oteli detayını aç"><img src="images/proje-2.png" width="800"
+              height="1000" loading="lazy" alt="Büyük Mardin Oteli mimari görseli"><span class="pname">Büyük Mardin
+              Oteli</span></button>
+          <button class="pcard" type="button" data-title="HALİL AYDEMİR KUYUMCULUK" data-cat="ic-mimari ticari"
+            data-loc="Şanlıurfa" data-year="2025" data-area="Mağaza / İç Mekân" data-img="images/proje-3.jpeg"
+            data-desc="Lüks perakende deneyimini zarif detaylarla tanımlayan Halil Aydemir Kuyumculuk projesinde; heykelsi dairesel avizeler, sıcak tonlu lineer aydınlatmalar, dokulu duvar yüzeyleri ve pirinç vurgulu vitrin bankosuyla prestijli bir iç mekân oluşturuldu."
+            data-reveal="180" aria-label="Halil Akdemir Kuyumculuk detayını aç"><img src="images/proje-3.jpeg"
+              width="800" height="1000" loading="lazy" alt="Halil Akdemir Kuyumculuk iç mekan görseli"><span
+              class="pname">Halil Akdemir Kuyumculuk</span></button>
+          <button class="pcard" type="button" data-title="VEFA KUYUMCULUK" data-cat="mimari ticari" data-loc="Şanlıurfa"
+            data-year="2025" data-area="Cephe &amp; Mağaza" data-img="images/proje-4.jpeg"
+            data-desc="Doğal mermer kaplama, derin lacivert saçak detayı ve fırçalanmış altın harf kurgusuyla dikkat çeken Vefa Kuyumculuk cephe tasarımında; yalın geometrik çizgiler ve gizli LED aydınlatmalar ile kent içinde güçlü bir vitrin kimliği yaratıldı."
+            data-reveal="270" aria-label="Vefa Kuyumculuk detayını aç"><img src="images/proje-4.jpeg" width="800"
+              height="1000" loading="lazy" alt="Vefa Kuyumculuk dış cephe görseli"><span class="pname">Vefa
+              Kuyumculuk</span></button>
+          <button class="pcard" type="button" data-title="REZİDANS" data-cat="konut mimari" data-loc="Şanlıurfa"
+            data-year="2025" data-area="Çok Katlı Konut" data-img="images/proje-5.jpeg"
+            data-desc="Dikey cephe çerçeveleri, mimari lineer gece aydınlatmaları ve cam korkuluklu geniş teras balkonlarıyla kurgulanan modern rezidans projesi; çift kat yüksekliğindeki şeffaf lobi girişi ve doğal taş kaplamalarıyla çağdaş şehir yaşamına estetik bir yorum getiriyor."
+            data-reveal="0" aria-label="Rezidans detayını aç"><img src="images/proje-5.jpeg" width="800" height="1000"
+              loading="lazy" alt="Rezidans dış cephe mimari görseli"><span class="pname">Rezidans</span></button>
+          <button class="pcard" type="button" data-title="GÖK VİLLASI" data-cat="ic-mimari konut mimari"
+            data-loc="Şanlıurfa" data-year="2025" data-area="Müstakil Villa" data-img="images/proje-6.jpeg"
+            data-desc="Yatay kütle hareketleri, geniş cam açıklıkları, ahşap vurgular ve peyzajla bütünleşen özel yüzme havuzuyla tasarlanan Gök Villası; iç ve dış mekân arasındaki sınırları yumuşatan dingin ve modern bir aile yaşam alanı sunuyor."
+            data-reveal="90" aria-label="Gök Villası detayını aç"><img src="images/proje-6.jpeg" width="800"
+              height="1000" loading="lazy" alt="Gök Villası mimari görseli"><span class="pname">Gök
+              Villası</span></button>
+          <a class="pcard" href="projeler.html" data-reveal="90"><img src="images/hizmet-1.jpeg" width="800"
+              height="1000" loading="lazy" alt="Gök Villası havuzlu modern konut projesi"><span class="pname">Şifa
+              Et</span></a>
+          <a class="pcard" href="projeler.html" data-reveal="90"><img src="images/hizmet-2.png" width="800"
+              height="1000" loading="lazy" alt="Gök Villası havuzlu modern konut projesi"><span class="pname">Müstakil
+              Villa</span></a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" type="button" aria-label="Kapat"><svg viewBox="0 0 16 16" fill="none"
+          stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+          <path d="M1 1l14 14M15 1L1 15" />
+        </svg></button>
+      <div class="modal-img"><img id="mImg" src="images/proje-1.jpeg" alt=""></div>
+      <div class="modal-body">
+        <span class="label" id="mCat"></span>
+        <h2 id="mTitle"></h2>
+        <dl class="meta">
+          <div>
+            <dt>Konum</dt>
+            <dd id="mLoc"></dd>
+          </div>
+          <div>
+            <dt>Yıl</dt>
+            <dd id="mYear"></dd>
+          </div>
+          <div>
+            <dt>Kapsam</dt>
+            <dd id="mArea"></dd>
+          </div>
+        </dl>
+        <p id="mDesc">Halil Doğrudağ Mimarlık tarafından bağlamına uygun malzeme seçimi, fonksiyonel mekân kurgusu ve
+          çağdaş estetik anlayışla tasarlanan proje detayı.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <nav class="footer-links" aria-label="Alt menü">
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="projeler.html">Projeler</a>
+            <a href="hakkimizda.html">Biz Kimiz</a>
+            <a href="ekibimiz.html">Ekibimiz</a>
+            <a href="iletisim.html">İletişim</a>
+          </nav>
+          <address class="footer-contact" style="font-style:normal">
+            Grada Sitesi, Doğukent, 1224. Sokak No: 2<br>63000 Karaköprü / Şanlıurfa<br>
+            <a href="tel:+905353638961">+90 535 363 89 61</a><br>
+            <a href="mailto:info@halildogrudagmimarlik.com">info@halildogrudagmimarlik.com</a>
+          </address>
+        </div>
+        <div class="footer-right">
+          <a class="logo" href="index.html" aria-label="Halil Doğrudağ Mimarlık">
+            <img class="logo-img" src="images/logo.png" alt="Halil Doğrudağ Mimarlık">
+          </a>
+          <div>
+            <div class="social" style="margin-bottom:28px;justify-content:flex-end">
+              <a href="https://www.instagram.com/halildogrudagmimarlik/" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram">Instagram</a>
+            </div>
+            <p class="copyright">© 2026 Halil Doğrudağ Mimarlık</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="pt" aria-hidden="true">
+    <div class="pt-label"></div>
+  </div>
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('click', function (e) {
+      var card = e.target.closest('#projectGrid .pcard');
+      if (card && card.dataset.desc) {
+        var descEl = document.getElementById('mDesc');
+        if (descEl) descEl.textContent = card.dataset.desc;
+      }
+    });
+  </script>
+</body>
+
+</html>
